@@ -1,5 +1,8 @@
 # 🎨 Animated Profile Page
 
+## 🌍 Live Demo
+
+🔗 [View Project Online](https://s4084267.github.io/Animated-profile-page/)
 
 A beautiful, fully animated profile page with a stunning UI design. Perfect for portfolios, personal websites, or as a starting template for user profile interfaces.
 
@@ -56,39 +59,17 @@ A beautiful, fully animated profile page with a stunning UI design. Perfect for 
 
 ## 📦 Installation
 
-### Option 1: Direct Download
-1. Download the `profile.html` file
+Direct Download
+1. Download the `index.html` , `style.css` and `scripts.js` files
 2. Open it in any modern web browser
 3. That's it! No installation required
 
-### Option 2: Clone Repository
-```bash
-# Clone the repository
-git clone https://github.com/yourusername/profile-page.git
-
-# Navigate to the directory
-cd profile-page
-
-# Open in browser
-open profile.html
-```
-
-### Option 3: GitHub Pages
-1. Fork this repository
-2. Go to Settings > Pages
-3. Select your branch (usually `main`)
-4. Click Save
-5. Your site will be live at `https://yourusername.github.io/profile-page/`
-
 ## 💻 Usage
-
-### Basic Usage
-Simply open the `profile.html` file in your browser. The page is completely self-contained with all CSS and JavaScript inline.
 
 ### Customization
 
 #### Change Colors
-Update the CSS variables in the `<style>` section:
+Update the CSS variables in the `<style.css>` file:
 ```css
 :root {
     --red: #cd4f07;
@@ -183,9 +164,6 @@ Found a bug? Please open an issue with:
 - Screenshots (if applicable)
 - Browser and version
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 👨‍💻 Author
 
